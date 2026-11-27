@@ -59,8 +59,8 @@
                 <div class="flex items-center gap-4">
                     <form action="{{ url_for('storefront.shop') }}" method="GET" class="relative hidden sm:block w-64">
                         <input type="text" name="q" placeholder="Search earbuds, watches..." value="{{ request.args.get('q', '') }}"
-                                class="w-full bg-slate-100 text-slate-800 text-sm rounded-full pl-9 pr-4 py-2 focus:outline-none focus:ring-2 focus:ring-rose-500 border border-slate-200">
-                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-xs"></i>
+                                class="w-full bg-slate-100 text-slate-900 placeholder-slate-500 text-sm rounded-full pl-9 pr-4 py-2 shadow-inner focus:outline-none focus:bg-white focus:ring-2 focus:ring-rose-500 border border-rose-500">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-500 text-xs"></i>
                     </form>
 
                     <!-- Cart Button -->
@@ -79,9 +79,9 @@
     </nav>
 
     <!-- Flash Messages -->
-    <div class="max-w-7xl mx-auto px-4 mt-4 w-full">
-        {% with messages = get_flashed_messages(with_categories=true) %}
-            {% if messages %}
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        <div class="max-w-7xl mx-auto px-4 mt-4 w-full">
                 {% for category, message in messages %}
                     <div class="p-4 mb-3 rounded-lg text-sm flex items-center justify-between
                         {% if category == 'success' %} bg-emerald-50 text-emerald-800 border border-emerald-200
@@ -94,9 +94,9 @@
                         </div>
                     </div>
                 {% endfor %}
-            {% endif %}
-        {% endwith %}
-    </div>
+        </div>
+        {% endif %}
+    {% endwith %}
 
     <!-- Main Body Content -->
     <main class="flex-1">
