@@ -285,8 +285,9 @@ def test_live_engine_search_noise_products(app):
     """Verify live search on port 5000 returns Noise products with ranks and composite scores."""
     with app.app_context():
         client = RankingEngineClient()
-        # Search all
-        res = client.search(limit=20)
+        # Search all (catalog has 38 products across 5 categories; fetch enough to
+        # cover the specific products asserted below)
+        res = client.search(limit=50)
         assert res['status'] == 'success'
         assert res['engine_status'] == 'online'
         assert len(res['results']) >= 16
@@ -315,9 +316,9 @@ def test_live_engine_category_filtering(app):
         assert earbuds_cat is not None
         cat_id = earbuds_cat['category_id']
 
-        res = client.search(category_id=cat_id)
+        res = client.search(category_id=cat_id, limit=50)
         assert res['status'] == 'success'
-        assert len(res['results']) == 7
+        assert len(res['results']) == 10
         for p in res['results']:
             assert p['category_name'] == 'Wireless Earbuds'
 

@@ -20,10 +20,9 @@ def index():
     and 'Top Ranked by Engine' product grid fetched via engine_client.search().
     """
     engine_res = engine_client.search(limit=6)
+    # Keep the engine's order (it already interleaves sponsored products into
+    # capped 1-per-5 slots); don't re-float every sponsor to the top.
     ranked_products = engine_res.get('results', [])
-    sponsored = [p for p in ranked_products if p.get('is_sponsored')]
-    organic = [p for p in ranked_products if not p.get('is_sponsored')]
-    ranked_products = sponsored + organic
     engine_status = engine_res.get('engine_status', 'offline')
     engine_health = engine_client.health_check()
 
@@ -171,19 +170,22 @@ def shop():
             )
         )
     else:
-        # Default: 'relevant' / 'rank' -> sorted by engine composite score
-        products = sorted(
-            products,
-            key=lambda p: -float(p.get('composite_score', 0.0) or 0.0)
-        )
         sort_by = 'relevant'
 
-    # CRITICAL: Sponsored products ALWAYS come on top (#1 position)
-    sponsored_items = [p for p in products if p.get('is_sponsored')]
-    organic_items = [p for p in products if not p.get('is_sponsored')]
-    products = sponsored_items + organic_items
+    if sort_by == 'relevant':
+        # Default view: keep the engine's order exactly. It already ranks by
+        # composite score AND interleaves sponsored products into capped 1-per-5
+        # slots (positions 1, 6, 11, ...). Re-sorting or floating sponsors to the
+        # top here would destroy that 1:5 sponsored placement.
+        pass
+    else:
+        # The user chose an explicit price/rating sort, which breaks the 1:5
+        # interleaving, so sponsored products lead and organics follow in that sort.
+        sponsored_items = [p for p in products if p.get('is_sponsored')]
+        organic_items = [p for p in products if not p.get('is_sponsored')]
+        products = sponsored_items + organic_items
 
-    # Assign display rank order (Sponsored products lead at #1..k)
+    # Assign display rank order from the final order.
     for idx, item in enumerate(products, start=1):
         item['display_rank'] = idx
 

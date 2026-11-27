@@ -968,10 +968,9 @@ class RankingEngineClient:
             else:
                 item['display_badges'] = build_display_badges_for_item(item)
 
-        # Partition: sponsored items ALWAYS come FIRST at #1, organic items follow
-        sponsored = [p for p in results if p.get('is_sponsored')]
-        organic = [p for p in results if not p.get('is_sponsored')]
-        results[:] = sponsored + organic
+        # Preserve the engine's order: it already interleaves sponsors into capped
+        # 1-per-5 slots (positions 1, 6, 11, ...). Re-floating every sponsor to the
+        # top here would hide that 1:5 placement, so we only (re)number the ranks.
         for idx, item in enumerate(results, start=1):
             item['rank'] = idx
             item['display_rank'] = idx

@@ -227,8 +227,12 @@ def test_sorting_strategies(client):
     assert ratings == sorted(ratings, reverse=True)
 
 def test_sponsored_pinned_at_rank_one(client):
-    """Verify that when a product is sponsored, it is guaranteed rank #1 across all sort modes."""
-    # In Wireless Earbuds category, Noise Air Buds Pro 2 with ANC is sponsored
+    """A sponsored product always leads at rank #1 across all sort modes.
+    Wireless Earbuds has two active sponsors (Air Buds Pro 2 at slot 1, Buds
+    Connect at slot 6); on the default 'relevant' view the engine interleaves them
+    into 1-per-5 slots, so slot 1 leads. On explicit price/rating sorts a sponsor
+    still leads (which of the two depends on that sort)."""
+    earbud_sponsors = {'Noise Air Buds Pro 2 with ANC', 'Noise Buds Connect'}
     for sort_mode in ['relevant', 'price_asc', 'price_desc', 'rating']:
         resp = client.get(f'/shop?category=Wireless+Earbuds&sort={sort_mode}&format=json')
         assert resp.status_code == 200
@@ -237,7 +241,10 @@ def test_sponsored_pinned_at_rank_one(client):
         first_item = prods[0]
         assert first_item['is_sponsored'] is True
         assert first_item['display_rank'] == 1
-        assert 'Noise Air Buds Pro 2' in first_item['name']
+        assert first_item['name'] in earbud_sponsors
+        if sort_mode == 'relevant':
+            # engine interleave => slot-1 sponsor leads
+            assert 'Noise Air Buds Pro 2' in first_item['name']
 
 def test_storefront_hides_dynamic_weights(client):
     """Customer storefront must NOT expose dynamic smart weights sliders."""

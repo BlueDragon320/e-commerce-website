@@ -393,7 +393,227 @@ def sync():
                 "anc": 0.0,
                 "hits": 42,
                 "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943"
-            }
+            },
+            {
+                "name": "Noise ColorFit Pro 5",
+                "category": "Smartwatches",
+                "price": 3299.0,
+                "battery": 168.0,
+                "rating": 4.5,
+                "anc": 0.0,
+                "hits": 165,
+                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129"
+            },
+            {
+                "name": "Noise NoiseFit Force",
+                "category": "Smartwatches",
+                "price": 3999.0,
+                "battery": 240.0,
+                "rating": 4.6,
+                "anc": 0.0,
+                "hits": 162,
+                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129"
+            },
+            {
+                "name": "Noise ColorFit Caliber 3",
+                "category": "Smartwatches",
+                "price": 1799.0,
+                "battery": 120.0,
+                "rating": 4.2,
+                "anc": 0.0,
+                "hits": 174,
+                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129"
+            },
+            {
+                "name": "Noise Buds Xero",
+                "category": "Wireless Earbuds",
+                "price": 2199.0,
+                "battery": 40.0,
+                "rating": 4.4,
+                "anc": 1.0,
+                "hits": 168,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541"
+            },
+            {
+                "name": "Noise Buds Connect",
+                "category": "Wireless Earbuds",
+                "price": 899.0,
+                "battery": 30.0,
+                "rating": 4.0,
+                "anc": 0.0,
+                "hits": 180,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541"
+            },
+            {
+                "name": "Noise Buds N1",
+                "category": "Wireless Earbuds",
+                "price": 1599.0,
+                "battery": 42.0,
+                "rating": 4.3,
+                "anc": 1.0,
+                "hits": 171,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541"
+            },
+            {
+                "name": "Noise Nerve Pro",
+                "category": "Neckbands",
+                "price": 1099.0,
+                "battery": 40.0,
+                "rating": 4.2,
+                "anc": 0.0,
+                "hits": 174,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+            },
+            {
+                "name": "Noise Sense",
+                "category": "Neckbands",
+                "price": 799.0,
+                "battery": 30.0,
+                "rating": 4.0,
+                "anc": 0.0,
+                "hits": 180,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+            },
+            {
+                "name": "Noise Tune Active",
+                "category": "Neckbands",
+                "price": 1199.0,
+                "battery": 50.0,
+                "rating": 4.3,
+                "anc": 1.0,
+                "hits": 171,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+            },
+            {
+                "name": "Noise Flair Pro",
+                "category": "Neckbands",
+                "price": 1499.0,
+                "battery": 100.0,
+                "rating": 4.4,
+                "anc": 0.0,
+                "hits": 168,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+            },
+            {
+                "name": "Noise Comfort Neckband",
+                "category": "Neckbands",
+                "price": 699.0,
+                "battery": 24.0,
+                "rating": 3.9,
+                "anc": 0.0,
+                "hits": 183,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+            },
+            {
+                "name": "Noise Tune Max",
+                "category": "Neckbands",
+                "price": 1299.0,
+                "battery": 60.0,
+                "rating": 4.1,
+                "anc": 1.0,
+                "hits": 177,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+            },
+            {
+                "name": "Noise One Over-Ear",
+                "category": "Headphones",
+                "price": 2499.0,
+                "battery": 60.0,
+                "rating": 4.3,
+                "anc": 1.0,
+                "hits": 171,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+            },
+            {
+                "name": "Noise Three Wireless",
+                "category": "Headphones",
+                "price": 2999.0,
+                "battery": 70.0,
+                "rating": 4.5,
+                "anc": 1.0,
+                "hits": 165,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+            },
+            {
+                "name": "Noise Defy",
+                "category": "Headphones",
+                "price": 1999.0,
+                "battery": 50.0,
+                "rating": 4.1,
+                "anc": 0.0,
+                "hits": 177,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+            },
+            {
+                "name": "Noise Elan",
+                "category": "Headphones",
+                "price": 1699.0,
+                "battery": 40.0,
+                "rating": 4.0,
+                "anc": 0.0,
+                "hits": 180,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+            },
+            {
+                "name": "Noise Guru ANC",
+                "category": "Headphones",
+                "price": 3499.0,
+                "battery": 80.0,
+                "rating": 4.6,
+                "anc": 1.0,
+                "hits": 162,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+            },
+            {
+                "name": "Noise Airwave",
+                "category": "Headphones",
+                "price": 1499.0,
+                "battery": 45.0,
+                "rating": 4.0,
+                "anc": 0.0,
+                "hits": 180,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+            },
+            {
+                "name": "Noise Pulse Headphones",
+                "category": "Headphones",
+                "price": 1899.0,
+                "battery": 50.0,
+                "rating": 4.2,
+                "anc": 0.0,
+                "hits": 174,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+            },
+            {
+                "name": "Noise i7 Smart Glasses",
+                "category": "Smart Eyewear",
+                "price": 5999.0,
+                "battery": 10.0,
+                "rating": 4.3,
+                "anc": 0.0,
+                "hits": 171,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943"
+            },
+            {
+                "name": "Noise Avatar Eyewear",
+                "category": "Smart Eyewear",
+                "price": 4499.0,
+                "battery": 8.0,
+                "rating": 4.0,
+                "anc": 0.0,
+                "hits": 180,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943"
+            },
+            {
+                "name": "Noise i1 Pro Glasses",
+                "category": "Smart Eyewear",
+                "price": 6999.0,
+                "battery": 12.0,
+                "rating": 4.4,
+                "anc": 0.0,
+                "hits": 168,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943"
+            },
         ]
 
         created_products = []
@@ -438,7 +658,7 @@ def sync():
                 db.session.add(pav)
 
         db.session.commit()
-        print(f"  ✓ 16 Noise products and attribute measurements registered across 5 categories.")
+        print(f"  ✓ {len(created_products)} Noise products and attribute measurements registered across 5 categories.")
 
         # -------------------------------------------------------------
         # 7. Recompute composite scores for all categories
@@ -448,19 +668,38 @@ def sync():
             print(f"  ✓ Recomputed composite scores for category '{cat_name}' (ID: {cat.category_id})")
 
         # -------------------------------------------------------------
-        # 8. Add active sponsored placement for Noise Air Buds Pro 2 with ANC
+        # 8. Add active sponsored placements (one per category at slot 1,
+        #    a second at slot 6 where the category is large enough) so the
+        #    1-per-5 interleaving is clearly visible on the storefront.
         # -------------------------------------------------------------
-        if air_buds_pro_product:
-            sp = SponsoredPlacement(
-                product_id=air_buds_pro_product.product_id,
-                slot_position=1,
+        products_by_name = {p.name: p for p in created_products}
+        sponsor_specs = [
+            ("Noise Air Buds Pro 2 with ANC", 1),   # Wireless Earbuds
+            ("Noise Buds Connect", 6),              # Wireless Earbuds (slot 6)
+            ("Noise Diva Smartwatch", 1),           # Smartwatches
+            ("Noise ColorFit Caliber 3", 6),        # Smartwatches (slot 6)
+            ("Noise Sense", 1),                     # Neckbands
+            ("Noise Comfort Neckband", 6),          # Neckbands (slot 6)
+            ("Noise Defy", 1),                      # Headphones
+            ("Noise Elan", 6),                      # Headphones (slot 6)
+            ("Noise Avatar Eyewear", 1),            # Smart Eyewear
+        ]
+        placed = 0
+        for sp_name, slot in sponsor_specs:
+            prod = products_by_name.get(sp_name)
+            if not prod:
+                print(f"  ! Sponsor target not found, skipped: {sp_name}")
+                continue
+            db.session.add(SponsoredPlacement(
+                product_id=prod.product_id,
+                slot_position=slot,
                 start_date=date.today(),
                 end_date=date.today() + timedelta(days=30),
                 is_active=True
-            )
-            db.session.add(sp)
-            db.session.commit()
-            print(f"  ✓ Sponsored placement created for '{air_buds_pro_product.name}' at slot 1")
+            ))
+            placed += 1
+        db.session.commit()
+        print(f"  ✓ {placed} sponsored placements created across categories (slots 1 and 6).")
 
         # -------------------------------------------------------------
         # 9. Add seed search logs for insights
@@ -487,7 +726,7 @@ def sync():
         db.session.commit()
         print("  ✓ Analytics search logs generated.")
 
-        print("\n🎉 Sync completed successfully! 16 Noise products indexed across 5 categories.")
+        print(f"\n🎉 Sync completed successfully! {len(created_products)} Noise products indexed across 5 categories.")
         print(f"   Platform Superadmin : admin / admin123 (Inspect all categories)")
         print(f"   Tenant ('Noise Official'): techmart_admin / company123, noise_admin / company123 (Categories: 4, 5, 6, 7, 8)")
 
