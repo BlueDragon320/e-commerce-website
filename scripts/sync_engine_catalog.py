@@ -402,7 +402,7 @@ def sync():
                 "rating": 4.5,
                 "anc": 0.0,
                 "hits": 165,
-                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/3_8cf78bd7-134a-4b21-a755-aea5507a5c69.webp"
             },
             {
                 "name": "Noise NoiseFit Force",
@@ -412,7 +412,7 @@ def sync():
                 "rating": 4.6,
                 "anc": 0.0,
                 "hits": 162,
-                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/Artboard1_1e620932-f281-4ab4-b888-054577c8c66e.png"
             },
             {
                 "name": "Noise ColorFit Caliber 3",
@@ -422,7 +422,7 @@ def sync():
                 "rating": 4.2,
                 "anc": 0.0,
                 "hits": 174,
-                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129"
+                "image_url": "https://www.gonoise.com/cdn/shop/products/Artboard1_c0e10f89-8b2c-4fea-8c75-86ca8844ab55.png"
             },
             {
                 "name": "Noise Buds Xero",
@@ -432,7 +432,7 @@ def sync():
                 "rating": 4.4,
                 "anc": 1.0,
                 "hits": 168,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/image_52_e26d11f2-057b-48fe-be5c-3d84a109f8c0.png"
             },
             {
                 "name": "Noise Buds Connect",
@@ -442,7 +442,7 @@ def sync():
                 "rating": 4.0,
                 "anc": 0.0,
                 "hits": 180,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/BudsConnect.821_2.png"
             },
             {
                 "name": "Noise Buds N1",
@@ -452,7 +452,7 @@ def sync():
                 "rating": 4.3,
                 "anc": 1.0,
                 "hits": 171,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/1.1_3d5dd6de-4e27-4a0c-80ff-ac9e91f4ee10.png"
             },
             {
                 "name": "Noise Nerve Pro",
@@ -462,7 +462,7 @@ def sync():
                 "rating": 4.2,
                 "anc": 0.0,
                 "hits": 174,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+                "image_url": "https://www.gonoise.com/cdn/shop/products/allcolors.1718_6222d003-4725-4f3f-9214-34a26efd5589.png"
             },
             {
                 "name": "Noise Sense",
@@ -472,7 +472,7 @@ def sync():
                 "rating": 4.0,
                 "anc": 0.0,
                 "hits": 180,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+                "image_url": "https://www.gonoise.com/cdn/shop/products/SenseBlack_1.png"
             },
             {
                 "name": "Noise Tune Active",
@@ -482,7 +482,7 @@ def sync():
                 "rating": 4.3,
                 "anc": 1.0,
                 "hits": 171,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+                "image_url": "https://www.gonoise.com/cdn/shop/products/1.1_2259fe27-323e-4e46-be09-ebed31500eb4.png"
             },
             {
                 "name": "Noise Flair Pro",
@@ -492,7 +492,7 @@ def sync():
                 "rating": 4.4,
                 "anc": 0.0,
                 "hits": 168,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/10_result_7ec3fcf0-3098-4d54-8c3d-407d83b684b2.webp"
             },
             {
                 "name": "Noise Comfort Neckband",
@@ -502,7 +502,7 @@ def sync():
                 "rating": 3.9,
                 "anc": 0.0,
                 "hits": 183,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+                "image_url": "https://www.gonoise.com/cdn/shop/products/allcolors.1718.png"
             },
             {
                 "name": "Noise Tune Max",
@@ -512,7 +512,7 @@ def sync():
                 "rating": 4.1,
                 "anc": 1.0,
                 "hits": 177,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/1_d6e9a799-537b-4dc7-ad33-cf554996be15.png"
             },
             {
                 "name": "Noise One Over-Ear",
@@ -522,7 +522,7 @@ def sync():
                 "rating": 4.3,
                 "anc": 1.0,
                 "hits": 171,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/Frame2147240686_result.webp"
             },
             {
                 "name": "Noise Three Wireless",
@@ -532,7 +532,7 @@ def sync():
                 "rating": 4.5,
                 "anc": 1.0,
                 "hits": 165,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/1.116_result.webp"
             },
             {
                 "name": "Noise Defy",
@@ -542,7 +542,7 @@ def sync():
                 "rating": 4.1,
                 "anc": 0.0,
                 "hits": 177,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/AM5_Mauve_Haze4.png"
             },
             {
                 "name": "Noise Elan",
@@ -552,7 +552,7 @@ def sync():
                 "rating": 4.0,
                 "anc": 0.0,
                 "hits": 180,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/8_result_9ac554f9-4757-426d-afbb-47baea67e1d9.webp"
             },
             {
                 "name": "Noise Guru ANC",
@@ -562,7 +562,7 @@ def sync():
                 "rating": 4.6,
                 "anc": 1.0,
                 "hits": 162,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/3-removebg-preview_6.png"
             },
             {
                 "name": "Noise Airwave",
@@ -572,7 +572,7 @@ def sync():
                 "rating": 4.0,
                 "anc": 0.0,
                 "hits": 180,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/1-1_result.webp"
             },
             {
                 "name": "Noise Pulse Headphones",
@@ -582,7 +582,7 @@ def sync():
                 "rating": 4.2,
                 "anc": 0.0,
                 "hits": 174,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/green_result_93cfa949-7bb8-4e02-bf3d-891b68b28bba.webp"
             },
             {
                 "name": "Noise i7 Smart Glasses",
@@ -592,7 +592,7 @@ def sync():
                 "rating": 4.3,
                 "anc": 0.0,
                 "hits": 171,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/Frame_2-removebg-preview.png"
             },
             {
                 "name": "Noise Avatar Eyewear",
@@ -602,7 +602,7 @@ def sync():
                 "rating": 4.0,
                 "anc": 0.0,
                 "hits": 180,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/Artboard_1_copy_8-3_result.webp"
             },
             {
                 "name": "Noise i1 Pro Glasses",
@@ -612,7 +612,7 @@ def sync():
                 "rating": 4.4,
                 "anc": 0.0,
                 "hits": 168,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943"
+                "image_url": "https://www.gonoise.com/cdn/shop/files/AirClipsPurple_5.webp"
             },
         ]
 

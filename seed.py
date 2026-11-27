@@ -367,7 +367,7 @@ def seed():
                 "review_count": 1420,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/3_8cf78bd7-134a-4b21-a755-aea5507a5c69.webp",
                 "description": "1.85'' AMOLED smartwatch with Bluetooth calling, 100+ sports modes and 7-day battery.",
                 "specs": {"Display": "1.85'' AMOLED", "Calling": "Bluetooth v5.3", "Battery": "7 days", "Health": "HR, SpO2, Sleep"}
             },
@@ -382,7 +382,7 @@ def seed():
                 "review_count": 860,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/Artboard1_1e620932-f281-4ab4-b888-054577c8c66e.png",
                 "description": "Rugged outdoor smartwatch with 10-day battery, built-in GPS and military-grade durability.",
                 "specs": {"Battery": "10 days (240h)", "GPS": "Built-in GPS", "Durability": "MIL-STD-810G", "Display": "1.96'' AMOLED"}
             },
@@ -397,7 +397,7 @@ def seed():
                 "review_count": 2310,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://www.gonoise.com/cdn/shop/files/NoiseColorFitUltra3-BlackEliteEdition_1_grande.png?v=1695122129",
+                "image_url": "https://www.gonoise.com/cdn/shop/products/Artboard1_c0e10f89-8b2c-4fea-8c75-86ca8844ab55.png",
                 "description": "Everyday smartwatch with large display, Bluetooth calling and 5-day battery life.",
                 "specs": {"Display": "1.83'' HD", "Calling": "Bluetooth Calling", "Battery": "5 days", "Modes": "100 Sports Modes"}
             },
@@ -412,7 +412,7 @@ def seed():
                 "review_count": 980,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/image_52_e26d11f2-057b-48fe-be5c-3d84a109f8c0.png",
                 "description": "Hybrid ANC earbuds with quad-mic ENC, 40h playtime and ultra-low latency gaming mode.",
                 "specs": {"ANC": "32dB Hybrid ANC", "Battery": "40 Hours", "Mics": "Quad-Mic ENC", "Latency": "45ms Low-Latency"}
             },
@@ -427,7 +427,7 @@ def seed():
                 "review_count": 4120,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/BudsConnect.821_2.png",
                 "description": "Budget TWS earbuds with 30h playtime, 10mm drivers and Instacharge fast charging.",
                 "specs": {"Battery": "30 Hours", "Drivers": "10mm Bass", "Charging": "Instacharge", "Latency": "Low Latency"}
             },
@@ -442,7 +442,7 @@ def seed():
                 "review_count": 1560,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/3.74_copy_result.webp?v=1744177541",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/1.1_3d5dd6de-4e27-4a0c-80ff-ac9e91f4ee10.png",
                 "description": "ANC earbuds with 42h playtime, Hyper Sync Bluetooth and sweat resistance.",
                 "specs": {"ANC": "Active Noise Cancellation", "Battery": "42 Hours", "Bluetooth": "Hyper Sync v5.3", "Rating": "IPX5"}
             },
@@ -457,7 +457,7 @@ def seed():
                 "review_count": 1890,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389",
+                "image_url": "https://www.gonoise.com/cdn/shop/products/allcolors.1718_6222d003-4725-4f3f-9214-34a26efd5589.png",
                 "description": "Gaming neckband with 40h playtime, dual pairing and 11.2mm bass drivers.",
                 "specs": {"Battery": "40 Hours", "Drivers": "11.2mm", "Pairing": "Dual Device", "Latency": "Low Latency"}
             },
@@ -472,7 +472,7 @@ def seed():
                 "review_count": 2640,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389",
+                "image_url": "https://www.gonoise.com/cdn/shop/products/SenseBlack_1.png",
                 "description": "Lightweight neckband with magnetic earbuds, 30h playtime and fast charging.",
                 "specs": {"Battery": "30 Hours", "Earbuds": "Magnetic", "Charging": "Type-C Fast", "Calls": "ENC Mic"}
             },
@@ -487,7 +487,7 @@ def seed():
                 "review_count": 1210,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389",
+                "image_url": "https://www.gonoise.com/cdn/shop/products/1.1_2259fe27-323e-4e46-be09-ebed31500eb4.png",
                 "description": "ANC neckband with 50h playtime, environmental noise cancellation and bass boost.",
                 "specs": {"ANC": "Hybrid ANC", "Battery": "50 Hours", "Bass": "Bass Boost Button", "Calls": "ENC"}
             },
@@ -502,7 +502,7 @@ def seed():
                 "review_count": 760,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/10_result_7ec3fcf0-3098-4d54-8c3d-407d83b684b2.webp",
                 "description": "Marathon neckband with 100h playtime, vibration alerts and titanium drivers.",
                 "specs": {"Battery": "100 Hours", "Alerts": "Vibration", "Drivers": "Titanium", "Charge": "10min=20h"}
             },
@@ -517,7 +517,7 @@ def seed():
                 "review_count": 3380,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389",
+                "image_url": "https://www.gonoise.com/cdn/shop/products/allcolors.1718.png",
                 "description": "Entry neckband with 24h playtime, ergonomic fit and magnetic buds.",
                 "specs": {"Battery": "24 Hours", "Fit": "Ergonomic", "Earbuds": "Magnetic", "Calls": "HD Mic"}
             },
@@ -532,7 +532,7 @@ def seed():
                 "review_count": 990,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/2.1699.png?v=1656585389",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/1_d6e9a799-537b-4dc7-ad33-cf554996be15.png",
                 "description": "ANC neckband with 60h playtime, dedicated bass switch and Type-C charging.",
                 "specs": {"ANC": "ENC + ANC", "Battery": "60 Hours", "Bass": "Bass Switch", "Charging": "Type-C"}
             },
@@ -547,7 +547,7 @@ def seed():
                 "review_count": 640,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/Frame2147240686_result.webp",
                 "description": "Over-ear ANC headphones with 60h playtime, plush memory-foam cushions and dual pairing.",
                 "specs": {"ANC": "Active Noise Cancellation", "Battery": "60 Hours", "Cushions": "Memory Foam", "Pairing": "Dual Device"}
             },
@@ -562,7 +562,7 @@ def seed():
                 "review_count": 520,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/1.116_result.webp",
                 "description": "Premium over-ear headphones with 70h playtime, 40mm drivers and Hybrid ANC.",
                 "specs": {"ANC": "Hybrid ANC", "Battery": "70 Hours", "Drivers": "40mm", "Codec": "AAC/SBC"}
             },
@@ -577,7 +577,7 @@ def seed():
                 "review_count": 880,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/AM5_Mauve_Haze4.png",
                 "description": "On-ear wireless headphones with 50h playtime and deep bass tuning.",
                 "specs": {"Battery": "50 Hours", "Type": "On-Ear", "Bass": "Deep Bass", "Calls": "ENC Mic"}
             },
@@ -592,7 +592,7 @@ def seed():
                 "review_count": 1150,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/8_result_9ac554f9-4757-426d-afbb-47baea67e1d9.webp",
                 "description": "Lightweight wireless headphones with 40h playtime and foldable design.",
                 "specs": {"Battery": "40 Hours", "Design": "Foldable", "Weight": "Lightweight", "Charging": "Type-C"}
             },
@@ -607,7 +607,7 @@ def seed():
                 "review_count": 410,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/3-removebg-preview_6.png",
                 "description": "Flagship ANC headphones with 80h playtime, adaptive ANC and Hi-Res audio.",
                 "specs": {"ANC": "Adaptive 40dB", "Battery": "80 Hours", "Audio": "Hi-Res", "Drivers": "40mm Titanium"}
             },
@@ -622,7 +622,7 @@ def seed():
                 "review_count": 1020,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/1-1_result.webp",
                 "description": "Entry over-ear headphones with 45h playtime and bold bass.",
                 "specs": {"Battery": "45 Hours", "Bass": "Bold Bass", "Type": "Over-Ear", "Calls": "HD Mic"}
             },
@@ -637,7 +637,7 @@ def seed():
                 "review_count": 730,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/1_3941f406-f4ff-4692-8ef4-6719497a0f56.webp?v=1720759157",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/green_result_93cfa949-7bb8-4e02-bf3d-891b68b28bba.webp",
                 "description": "Wireless headphones with 50h playtime, Type-C fast charge and ergonomic headband.",
                 "specs": {"Battery": "50 Hours", "Charge": "Type-C Fast", "Headband": "Ergonomic", "Codec": "SBC"}
             },
@@ -652,7 +652,7 @@ def seed():
                 "review_count": 320,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/Frame_2-removebg-preview.png",
                 "description": "Audio smart glasses with open-ear speakers, 10h playtime and UV protection.",
                 "specs": {"Audio": "Open-Ear Speakers", "Battery": "10 Hours", "Lens": "UV Protection", "Calls": "Dual Mic"}
             },
@@ -667,7 +667,7 @@ def seed():
                 "review_count": 280,
                 "is_featured": False,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/Artboard_1_copy_8-3_result.webp",
                 "description": "Lightweight audio eyewear with 8h playtime and quick-charge case.",
                 "specs": {"Audio": "Directional Audio", "Battery": "8 Hours", "Weight": "Lightweight", "Case": "Quick Charge"}
             },
@@ -682,7 +682,7 @@ def seed():
                 "review_count": 190,
                 "is_featured": True,
                 "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/products/S1_57e9472f-ddeb-4b8d-b74c-2ef1bf551ab1.png?v=1682400943",
+                "image_url": "https://www.gonoise.com/cdn/shop/files/AirClipsPurple_5.webp",
                 "description": "Premium audio glasses with 12h playtime, polarized lens and touch controls.",
                 "specs": {"Audio": "Hi-Fi Open-Ear", "Battery": "12 Hours", "Lens": "Polarized", "Controls": "Touch"}
             },
