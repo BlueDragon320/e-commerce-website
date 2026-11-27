@@ -75,8 +75,13 @@
             <div class="text-[10px] text-slate-400 uppercase font-bold tracking-wider mb-2">Engine Microservice</div>
             <div class="flex items-center justify-between text-xs">
                 <span class="flex items-center gap-2">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    {% if engine_online %}
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" title="Engine online"></span>
                     <span class="text-slate-300 font-mono text-[11px]">:5000 / Company 1</span>
+                    {% else %}
+                    <span class="w-2 h-2 rounded-full bg-rose-500" title="Engine offline"></span>
+                    <span class="text-slate-400 font-mono text-[11px]">:5000 offline</span>
+                    {% endif %}
                 </span>
                 <a href="{{ url_for('admin.api_engine_status') }}" target="_blank" class="text-rose-400 hover:text-rose-300 text-[10px]">API</a>
             </div>

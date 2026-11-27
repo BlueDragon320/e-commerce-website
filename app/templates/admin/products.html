@@ -129,7 +129,7 @@
                         </td>
 
                         <td class="px-5 py-3.5 font-extrabold text-slate-900">{{ currency }}{{ '{:,.0f}'.format(prod.price) }}</td>
-                        <td class="px-5 py-3.5 font-semibold text-slate-700">{{ prod.battery_life }}h</td>
+                        <td class="px-5 py-3.5 font-semibold text-slate-700">{{ (prod.battery_life|int ~ 'h') if prod.battery_life else '—' }}</td>
                         <td class="px-5 py-3.5">
                             {% if prod.anc %}
                             <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">YES</span>

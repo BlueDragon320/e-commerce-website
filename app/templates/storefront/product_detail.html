@@ -98,7 +98,7 @@
                     <i class="fa-solid fa-battery-full text-slate-400 text-base"></i>
                     <div>
                         <div class="text-[10px] text-slate-400 uppercase font-semibold">Battery Life</div>
-                        <div class="font-bold">{{ product.battery_life }} Hours</div>
+                        <div class="font-bold">{{ product.battery_life|int if product.battery_life else '—' }} Hours</div>
                     </div>
                 </div>
                 <div class="flex items-center gap-2 text-xs text-slate-700">
@@ -151,7 +151,7 @@
                 </div>
                 <h4 class="font-bold text-slate-900 text-sm mb-1">Extended Playtime</h4>
                 <p class="text-xs text-slate-600">
-                    Up to {{ product.battery_life }} hours of playback on a single charge with fast charging support.
+                    Up to {{ product.battery_life|int if product.battery_life else 'all-day' }} hours of playback on a single charge with fast charging support.
                 </p>
             </div>
 

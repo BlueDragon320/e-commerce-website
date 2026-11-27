@@ -249,7 +249,30 @@ def seed():
                     "Battery": "48 Hours playtime (wireless charging)"
                 }
             },
-            # 12. Wireless Neckband
+            # 12. Open-Ear Audio Pods
+            # NOTE: order of these three (Pure Pods, Tune Charge, Flair XL) must match
+            # the engine's seed/sync so product ids line up across both databases.
+            {
+                "name": "Noise Pure Pods",
+                "category": "Wireless Earbuds",
+                "price": 2999.0,
+                "original_price": 6999.0,
+                "battery_life": 80.0,
+                "anc": False,
+                "rating": 4.3,
+                "review_count": 860,
+                "is_featured": True,
+                "in_stock": True,
+                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/5_78ab6c3d-0bf3-495b-9580-c640e5cf459d.webp?v=1720444316",
+                "description": "Revolutionary AirWave technology open-ear wireless pods for zero ear fatigue, natural ambient listening, and 80h battery.",
+                "specs": {
+                    "Technology": "AirWave Open-Ear Sound Diffusion",
+                    "Comfort": "Zero in-ear pressure earhooks",
+                    "Battery": "80 Hours total playtime with dock",
+                    "Calls": "Quad Mic directional ENC"
+                }
+            },
+            # 13. Wireless Neckband
             {
                 "name": "Noise Tune Charge",
                 "category": "Neckbands",
@@ -270,7 +293,7 @@ def seed():
                     "Magnetic Earbuds": "Magnetic clip lock on buds"
                 }
             },
-            # 13. Marathon Battery Neckband
+            # 14. Marathon Battery Neckband
             {
                 "name": "Noise Flair XL",
                 "category": "Neckbands",
@@ -289,27 +312,6 @@ def seed():
                     "Vibration": "Built-in incoming call vibration alert",
                     "Fast Charge": "10 mins charge = 15 hours playback",
                     "Drivers": "10mm Titanium-coated drivers"
-                }
-            },
-            # 14. Open-Ear Audio Pods
-            {
-                "name": "Noise Pure Pods",
-                "category": "Wireless Earbuds",
-                "price": 2999.0,
-                "original_price": 6999.0,
-                "battery_life": 80.0,
-                "anc": False,
-                "rating": 4.3,
-                "review_count": 860,
-                "is_featured": True,
-                "in_stock": True,
-                "image_url": "https://cdn.shopify.com/s/files/1/0997/6284/files/5_78ab6c3d-0bf3-495b-9580-c640e5cf459d.webp?v=1720444316",
-                "description": "Revolutionary AirWave technology open-ear wireless pods for zero ear fatigue, natural ambient listening, and 80h battery.",
-                "specs": {
-                    "Technology": "AirWave Open-Ear Sound Diffusion",
-                    "Comfort": "Zero in-ear pressure earhooks",
-                    "Battery": "80 Hours total playtime with dock",
-                    "Calls": "Quad Mic directional ENC"
                 }
             },
             # 15. Wireless Over-Ear Headphones

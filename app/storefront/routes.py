@@ -2,7 +2,7 @@ import uuid
 import time
 import random
 from flask import render_template, request, redirect, url_for, session, jsonify, flash, current_app
-from app import db
+from app import db, csrf
 from app.models import Product, CartItem, Order, OrderItem
 from app.engine_client import engine_client, CATEGORY_SYNONYMS
 from . import storefront
@@ -122,7 +122,12 @@ def shop():
             )
             products = fallback_res.get('results', [])
             if not products:
-                local_prods = Product.query.filter(Product.category.ilike(f"%{category}%")).all()
+                local_q = Product.query.filter(Product.category.ilike(f"%{category}%"))
+                # Honour the search term in the local fallback too, so a query like
+                # ?q=xyz&category=Smartwatches doesn't fall back to every smartwatch.
+                if q:
+                    local_q = local_q.filter(Product.name.ilike(f"%{q}%"))
+                local_prods = local_q.all()
                 products = []
                 for p in local_prods:
                     products.append({
@@ -355,6 +360,9 @@ def smart_rank():
 
     return jsonify(search_res)
 
+if csrf is not None:
+    csrf.exempt(smart_rank)
+
 # -----------------------------------------------------------------------------
 # Cart and Simulated Checkout Flow
 # -----------------------------------------------------------------------------
@@ -442,10 +450,11 @@ def add_to_cart(product_id):
         return redirect(request.referrer or url_for('storefront.shop'))
 
     item = CartItem.query.filter_by(session_id=sid, product_id=product.id).first()
+    MAX_QTY = 10
     if item:
-        item.quantity += qty
+        item.quantity = min(item.quantity + qty, MAX_QTY)
     else:
-        item = CartItem(session_id=sid, product_id=product.id, quantity=qty)
+        item = CartItem(session_id=sid, product_id=product.id, quantity=min(qty, MAX_QTY))
         db.session.add(item)
     db.session.commit()
 
@@ -487,11 +496,17 @@ def update_cart_quantity(item_id):
     if not item:
         return jsonify({'status': 'error', 'message': 'Item not found'}), 404
 
-    qty = int(request.form.get('quantity') or request.get_json(silent=True, force=True).get('quantity', 1))
+    raw_qty = request.form.get('quantity')
+    if raw_qty is None:
+        raw_qty = (request.get_json(silent=True) or {}).get('quantity', 1)
+    try:
+        qty = int(raw_qty)
+    except (ValueError, TypeError):
+        qty = 1
     if qty <= 0:
         db.session.delete(item)
     else:
-        item.quantity = qty
+        item.quantity = min(qty, 10)  # server-side cap
     db.session.commit()
 
     if request.is_json or request.headers.get('Accept') == 'application/json':

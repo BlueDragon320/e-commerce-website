@@ -373,6 +373,14 @@ class RankingEngineClient:
             return current_app.config['RANKING_COMPANY_ID']
         return 1
 
+    @property
+    def _auth_headers(self):
+        """Shared-secret header the engine requires for product writes."""
+        key = None
+        if has_app_context():
+            key = current_app.config.get('ENGINE_API_KEY')
+        return {'X-API-Key': key} if key else {}
+
     def health_check(self):
         """
         Check if the ranking engine microservice is reachable and measure latency.
@@ -830,11 +838,10 @@ class RankingEngineClient:
 
         for item in results:
             p_name = item.get('name', '').strip()
+            # Match engine products to local rows by NAME only. The two databases'
+            # ids are not guaranteed to line up, so an id-based fallback would bind
+            # a card to the wrong local product (and wrong price / add-to-cart).
             prod = prods_by_name.get(p_name.lower()) if p_name else None
-            if not prod and 'product_id' in item:
-                candidate = prods_by_id.get(item['product_id'])
-                if candidate and (candidate.name.lower() in p_name.lower() or p_name.lower() in candidate.name.lower()):
-                    prod = candidate
 
             engine_price = _extract_engine_price(item.get('attributes', {}))
 
@@ -868,8 +875,9 @@ class RankingEngineClient:
                             except (ValueError, TypeError):
                                 review_val = 145
 
+                            # Let the local DB assign the id (do NOT reuse the engine's
+                            # product_id, which may collide with an unrelated local row).
                             new_prod = Product(
-                                id=item.get('product_id'),
                                 name=p_name or f"Product #{item.get('product_id')}",
                                 slug=clean_slug,
                                 category=item.get('category_name') or 'Electronics',
@@ -1006,11 +1014,12 @@ class RankingEngineClient:
             }
         }
         target_id = product_id
+        headers = self._auth_headers
         url = f"{self.base_url}/api/v1/product/{target_id}?company_id={self.company_id}"
         try:
-            resp = requests.post(url, json=payload, timeout=self.timeout)
+            resp = requests.post(url, json=payload, timeout=self.timeout, headers=headers)
             if resp.status_code in (404, 405):
-                resp = requests.put(url, json=payload, timeout=self.timeout)
+                resp = requests.put(url, json=payload, timeout=self.timeout, headers=headers)
 
             # If 404, attempt resolution by product name on engine
             if resp.status_code == 404 and clean_name:
@@ -1026,9 +1035,9 @@ class RankingEngineClient:
                                 eng_id = item.get('product_id')
                                 if eng_id and eng_id != target_id:
                                     alt_url = f"{self.base_url}/api/v1/product/{eng_id}?company_id={self.company_id}"
-                                    resp = requests.post(alt_url, json=payload, timeout=self.timeout)
+                                    resp = requests.post(alt_url, json=payload, timeout=self.timeout, headers=headers)
                                     if resp.status_code in (404, 405):
-                                        resp = requests.put(alt_url, json=payload, timeout=self.timeout)
+                                        resp = requests.put(alt_url, json=payload, timeout=self.timeout, headers=headers)
                                     break
                 except Exception as inner_e:
                     logger.debug(f"Engine name resolution failed during sync: {inner_e}")
@@ -1249,8 +1258,8 @@ class RankingEngineClient:
             price_min, price_max = 500.0, 15000.0
         rating_min, rating_max = 0.0, 5.0
 
-        b_norm = min(max((prod.battery_life - battery_min) / (battery_max - battery_min), 0.0), 1.0)
-        p_norm = min(max((price_max - prod.price) / (price_max - price_min), 0.0), 1.0) # lower is better
+        b_norm = min(max(((prod.battery_life or 0.0) - battery_min) / (battery_max - battery_min), 0.0), 1.0)
+        p_norm = min(max((price_max - (prod.price or 0.0)) / (price_max - price_min), 0.0), 1.0) # lower is better
         r_val = prod.rating if prod.rating is not None else 0.0
         if r_val > 5.0 and r_val <= 100.0:
             r_val = r_val / 20.0
@@ -1341,8 +1350,8 @@ class RankingEngineClient:
             price_min, price_max = 500.0, 15000.0
         rating_min, rating_max = 0.0, 5.0
 
-        b_norm = min(max((product.battery_life - battery_min) / (battery_max - battery_min), 0.0), 1.0)
-        p_norm = min(max((price_max - product.price) / (price_max - price_min), 0.0), 1.0)
+        b_norm = min(max(((product.battery_life or 0.0) - battery_min) / (battery_max - battery_min), 0.0), 1.0)
+        p_norm = min(max((price_max - (product.price or 0.0)) / (price_max - price_min), 0.0), 1.0)
         rating_val = product.rating if product.rating is not None else 0.0
         if rating_val > 5.0 and rating_val <= 100.0:
             rating_val = rating_val / 20.0

@@ -9,8 +9,12 @@ class BaseConfig:
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     
     # Ranking Engine Integration
-    RANKING_ENGINE_URL = os.environ.get('RANKING_ENGINE_URL', 'http://localhost:5000')
+    # Use 127.0.0.1 (not 'localhost'): on Windows 'localhost' resolves to ::1 first,
+    # and the engine listens on IPv4, costing ~2s per call before the fallback.
+    RANKING_ENGINE_URL = os.environ.get('RANKING_ENGINE_URL', 'http://127.0.0.1:5000')
     RANKING_COMPANY_ID = int(os.environ.get('RANKING_COMPANY_ID', '1'))
+    # Shared secret sent as X-API-Key when writing products to the engine.
+    ENGINE_API_KEY = os.environ.get('ENGINE_API_KEY', 'noise-engine-shared-key-2026')
     
     # Storefront settings
     PORT = int(os.environ.get('PORT', '5001'))
@@ -28,7 +32,7 @@ class TestingConfig(BaseConfig):
     TESTING = True
     WTF_CSRF_ENABLED = False
     SQLALCHEMY_DATABASE_URI = os.environ.get('TEST_DATABASE_URL') or 'sqlite:///:memory:'
-    RANKING_ENGINE_URL = os.environ.get('RANKING_ENGINE_URL', 'http://localhost:5000')
+    RANKING_ENGINE_URL = os.environ.get('RANKING_ENGINE_URL', 'http://127.0.0.1:5000')
     RANKING_COMPANY_ID = int(os.environ.get('RANKING_COMPANY_ID', '1'))
 
 class ProductionConfig(BaseConfig):

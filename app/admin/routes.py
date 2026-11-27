@@ -5,14 +5,23 @@ from urllib.parse import urlparse, urljoin
 from flask import render_template, request, redirect, url_for, flash, jsonify, current_app, session
 from slugify import slugify
 from app import db
-from app.models import Product, Order, OrderItem
+from app.models import Product, Order, OrderItem, CartItem
 from app.engine_client import engine_client
 from . import admin
 
 @admin.context_processor
 def inject_admin_data():
+    # Reflect real engine status in the sidebar dot. Only probe when an admin is
+    # logged in, so the login page stays fast.
+    engine_online = False
+    if session.get('admin_logged_in') or session.get('_user_id'):
+        try:
+            engine_online = engine_client.health_check().get('status') == 'online'
+        except Exception:
+            engine_online = False
     return {
-        'engine_url': current_app.config.get('RANKING_ENGINE_URL', 'http://localhost:5000')
+        'engine_url': current_app.config.get('RANKING_ENGINE_URL', 'http://127.0.0.1:5000'),
+        'engine_online': engine_online
     }
 
 def is_safe_url(target):
@@ -51,6 +60,9 @@ def login():
             session['admin_logged_in'] = True
             session['_user_id'] = '1'  # Platform Superadmin ID in engine
             session['_fresh'] = True
+            # The embedded engine "Category Overview" requires a company context;
+            # the superadmin has none, so seed the tenant to inspect (shared cookie).
+            session['inspect_company_id'] = current_app.config.get('RANKING_COMPANY_ID', 1)
             flash('Logged in successfully.', 'success')
             next_url = request.args.get('next')
             if next_url and is_safe_url(next_url):
@@ -351,6 +363,15 @@ def delete_product(product_id):
     """Delete a product."""
     prod = db.get_or_404(Product, product_id)
     name = prod.name
+    # Products in past orders can't be hard-deleted (order history references them,
+    # NOT NULL). Mark out of stock instead so order records stay intact.
+    if OrderItem.query.filter_by(product_id=prod.id).first():
+        prod.in_stock = False
+        db.session.commit()
+        flash(f"'{name}' appears in past orders, so it was marked out of stock instead of deleted.", "warning")
+        return redirect(url_for('admin.products'))
+    # Clear it from any active carts first (cart_items.product_id is NOT NULL).
+    CartItem.query.filter_by(product_id=prod.id).delete()
     db.session.delete(prod)
     db.session.commit()
     flash(f"Product '{name}' removed from catalog.", "info")

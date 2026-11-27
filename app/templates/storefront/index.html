@@ -150,9 +150,13 @@
             <!-- Product Card Content -->
             <div class="p-5 flex-1 flex flex-col">
                 <h3 class="font-bold text-slate-900 text-base mb-1.5 group-hover:text-rose-600 transition">
-                    <a href="{{ url_for('storefront.product_detail', product_id=item.local_product_id or item.product_id) }}">
+                    {% if item.local_product_id %}
+                    <a href="{{ url_for('storefront.product_detail', product_id=item.local_product_id) }}">
                         {{ item.name }}
                     </a>
+                    {% else %}
+                    {{ item.name }}
+                    {% endif %}
                 </h3>
 
                 <!-- Customer Rating -->
@@ -193,17 +197,24 @@
 
                 <!-- Card Actions -->
                 <div class="mt-auto pt-3 border-t border-slate-100 flex items-center justify-between gap-3">
-                    <a href="{{ url_for('storefront.product_detail', product_id=item.local_product_id or item.product_id) }}" 
+                    {% if item.local_product_id %}
+                    <a href="{{ url_for('storefront.product_detail', product_id=item.local_product_id) }}"
                        class="text-xs font-semibold text-slate-600 hover:text-slate-900 flex items-center gap-1">
                         View Details <i class="fa-solid fa-chevron-right text-[10px] text-slate-400"></i>
                     </a>
 
-                    <form action="{{ url_for('storefront.add_to_cart', product_id=item.local_product_id or item.product_id) }}" method="POST">
+                    <form action="{{ url_for('storefront.add_to_cart', product_id=item.local_product_id) }}" method="POST">
                         <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
                         <button type="submit" class="px-4 py-2 bg-slate-900 hover:bg-rose-600 text-white text-xs font-bold rounded-lg transition flex items-center gap-1.5">
                             <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
                         </button>
                     </form>
+                    {% else %}
+                    <span class="text-xs font-semibold text-slate-400">Details unavailable</span>
+                    <button type="button" disabled class="px-4 py-2 bg-slate-200 text-slate-400 text-xs font-bold rounded-lg cursor-not-allowed flex items-center gap-1.5">
+                        <i class="fa-solid fa-ban text-[10px]"></i> Unavailable
+                    </button>
+                    {% endif %}
                 </div>
             </div>
         </div>

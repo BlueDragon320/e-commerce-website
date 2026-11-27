@@ -7,7 +7,7 @@ def test_engine_client_init(app):
     """Test client initialization and default properties."""
     with app.app_context():
         client = RankingEngineClient()
-        assert client.base_url == "http://localhost:5000"
+        assert client.base_url == "http://127.0.0.1:5000"
         assert client.company_id == 1
         assert client.timeout == 3.0
 
@@ -209,9 +209,12 @@ def test_enrich_with_local_products_auto_create_missing(app):
             client._enrich_with_local_products(results)
 
         assert results[0]['image_url'] == engine_img
-        new_prod = db.session.get(Product, test_id)
+        # The local DB assigns its own id (not the engine's), to avoid id collisions.
+        # Look the product up by name, and confirm local_product_id points at it.
+        new_prod = Product.query.filter_by(name='Auto Created Engine Product').first()
         assert new_prod is not None
-        assert new_prod.name == 'Auto Created Engine Product'
+        assert new_prod.id != test_id
+        assert results[0]['local_product_id'] == new_prod.id
         assert new_prod.image_url == engine_img
         assert new_prod.price == 3499.0
 

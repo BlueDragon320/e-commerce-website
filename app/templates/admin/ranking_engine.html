@@ -211,12 +211,13 @@
                                     <!-- Composite Score -->
                                     <td class="px-4 py-3 whitespace-nowrap">
                                         <div class="flex items-center gap-1.5">
-                                            <span class="px-2 py-0.5 rounded-md text-xs font-black {% if p.composite_score >= 0.75 %}bg-emerald-100 text-emerald-800 border border-emerald-200{% elif p.composite_score >= 0.60 %}bg-amber-100 text-amber-800 border border-amber-200{% else %}bg-slate-100 text-slate-700 border border-slate-200{% endif %}">
-                                                {{ p.score_pct or ((p.composite_score * 100)|round(1)|string + '%') }}
+                                            {% set cs = p.composite_score or 0 %}
+                                            <span class="px-2 py-0.5 rounded-md text-xs font-black {% if cs >= 0.75 %}bg-emerald-100 text-emerald-800 border border-emerald-200{% elif cs >= 0.60 %}bg-amber-100 text-amber-800 border border-amber-200{% else %}bg-slate-100 text-slate-700 border border-slate-200{% endif %}">
+                                                {{ p.score_pct or ((cs * 100)|round(1)|string + '%') }}
                                             </span>
                                         </div>
                                         <div class="w-24 bg-slate-200 h-1.5 rounded-full overflow-hidden mt-1.5 border border-slate-200/50">
-                                            <div class="h-full rounded-full {% if p.composite_score >= 0.75 %}bg-emerald-500{% elif p.composite_score >= 0.60 %}bg-amber-500{% else %}bg-slate-400{% endif %}" style="width: {{ (p.composite_score * 100)|round(1) }}%;"></div>
+                                            <div class="h-full rounded-full {% if cs >= 0.75 %}bg-emerald-500{% elif cs >= 0.60 %}bg-amber-500{% else %}bg-slate-400{% endif %}" style="width: {{ (cs * 100)|round(1) }}%;"></div>
                                         </div>
                                     </td>
 
@@ -228,28 +229,28 @@
                                                 <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[10px] bg-slate-50 border border-slate-200 text-slate-700 shadow-2xs" title="Battery Life">
                                                     <i class="fa-solid fa-battery-three-quarters text-slate-400 text-[10px]"></i>
                                                     <span class="font-bold text-slate-900">{{ p.attributes['Battery Life (hours)'].display_value }}h</span>
-                                                    <span class="text-[9px] text-slate-400 font-mono">({{ (p.attributes['Battery Life (hours)'].normalized_value * 100)|round|int }}%)</span>
+                                                    <span class="text-[9px] text-slate-400 font-mono">({{ ((p.attributes['Battery Life (hours)'].normalized_value or 0) * 100)|round|int }}%)</span>
                                                 </span>
                                                 {% endif %}
                                                 {% if 'Price (INR)' in p.attributes %}
                                                 <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[10px] bg-slate-50 border border-slate-200 text-slate-700 shadow-2xs" title="Price Economy (Lower is Better)">
                                                     <i class="fa-solid fa-tag text-slate-400 text-[10px]"></i>
                                                     <span class="font-bold text-slate-900">{{ currency }}{{ '{:,.0f}'.format(p.attributes['Price (INR)'].display_value) if p.attributes['Price (INR)'].display_value is number else p.attributes['Price (INR)'].display_value }}</span>
-                                                    <span class="text-[9px] text-slate-400 font-mono">({{ (p.attributes['Price (INR)'].normalized_value * 100)|round|int }}%)</span>
+                                                    <span class="text-[9px] text-slate-400 font-mono">({{ ((p.attributes['Price (INR)'].normalized_value or 0) * 100)|round|int }}%)</span>
                                                 </span>
                                                 {% endif %}
                                                 {% if 'Rating' in p.attributes %}
                                                 <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[10px] bg-slate-50 border border-slate-200 text-slate-700 shadow-2xs" title="User Rating">
                                                     <i class="fa-solid fa-star text-amber-400 text-[10px]"></i>
                                                     <span class="font-bold text-slate-900">{{ p.attributes['Rating'].display_value }}</span>
-                                                    <span class="text-[9px] text-slate-400 font-mono">({{ (p.attributes['Rating'].normalized_value * 100)|round|int }}%)</span>
+                                                    <span class="text-[9px] text-slate-400 font-mono">({{ ((p.attributes['Rating'].normalized_value or 0) * 100)|round|int }}%)</span>
                                                 </span>
                                                 {% endif %}
                                                 {% if 'Active Noise Cancelling' in p.attributes %}
                                                 <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[10px] bg-slate-50 border border-slate-200 text-slate-700 shadow-2xs" title="Active Noise Cancelling">
                                                     <i class="fa-solid fa-waveform-lines text-slate-400 text-[10px]"></i>
                                                     <span class="font-bold text-slate-900">ANC: {{ p.attributes['Active Noise Cancelling'].display_value }}</span>
-                                                    <span class="text-[9px] text-slate-400 font-mono">({{ (p.attributes['Active Noise Cancelling'].normalized_value * 100)|round|int }}%)</span>
+                                                    <span class="text-[9px] text-slate-400 font-mono">({{ ((p.attributes['Active Noise Cancelling'].normalized_value or 0) * 100)|round|int }}%)</span>
                                                 </span>
                                                 {% endif %}
                                                 {% for aname, adata in p.attributes.items() %}
@@ -257,7 +258,7 @@
                                                     <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[10px] bg-slate-50 border border-slate-200 text-slate-700 shadow-2xs">
                                                         <span class="text-slate-500 font-medium">{{ aname }}:</span>
                                                         <span class="font-bold text-slate-900">{{ adata.display_value }}</span>
-                                                        <span class="text-[9px] text-slate-400 font-mono">({{ (adata.normalized_value * 100)|round|int }}%)</span>
+                                                        <span class="text-[9px] text-slate-400 font-mono">({{ ((adata.normalized_value or 0) * 100)|round|int }}%)</span>
                                                     </span>
                                                     {% endif %}
                                                 {% endfor %}
@@ -383,7 +384,7 @@
                     <i class="fa-solid fa-play text-xs"></i> Execute Rank Simulation
                 </button>
                 <button id="resetWeightsBtn" class="px-4 py-2.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-bold text-xs rounded-xl transition flex items-center gap-2 cursor-pointer">
-                    <i class="fa-solid fa-rotate-left text-xs"></i> Reset Defaults (35/35/15/15)
+                    <i class="fa-solid fa-rotate-left text-xs"></i> Reset Defaults
                 </button>
                 <span id="simQueryStatus" class="text-xs text-slate-500 italic ml-2"></span>
             </div>
@@ -495,6 +496,23 @@
     const simA = document.getElementById('simAnc');
     const simCatSelect = document.getElementById('simCategorySelect');
 
+    // Real per-category calibrated weights from the engine, so "Reset Defaults"
+    // restores each category's actual 100% split (not a hardcoded 35/35/15/15).
+    const CATEGORY_DEFAULTS = {
+        {% for cat in categories_data.get('categories', []) %}
+        {{ cat.category_id }}: { {% for a in cat.attributes %}"{{ a.name }}": {{ a.weight|round(0)|int }}{% if not loop.last %}, {% endif %}{% endfor %} }{% if not loop.last %},{% endif %}
+        {% endfor %}
+    };
+
+    function applyCategoryDefaults(catId) {
+        const d = CATEGORY_DEFAULTS[catId] || {};
+        if (simB) simB.value = d['Battery Life (hours)'] ?? 35;
+        if (simP) simP.value = d['Price (INR)'] ?? 35;
+        if (simR) simR.value = d['Rating'] ?? 15;
+        if (simA) simA.value = d['Active Noise Cancelling'] ?? 15;
+        updateSimLabels();
+    }
+
     const simValB = document.getElementById('simValBattery');
     const simValP = document.getElementById('simValPrice');
     const simValR = document.getElementById('simValRating');
@@ -539,18 +557,17 @@
     });
 
     if (simCatSelect) {
-        simCatSelect.addEventListener('change', runRankSimulation);
+        simCatSelect.addEventListener('change', () => {
+            applyCategoryDefaults(parseInt(simCatSelect.value));
+            runRankSimulation();
+        });
     }
 
-    // Reset Defaults
+    // Reset Defaults -> restore the selected category's real calibrated weights
     const resetBtn = document.getElementById('resetWeightsBtn');
     if (resetBtn) {
         resetBtn.addEventListener('click', () => {
-            simB.value = 35;
-            simP.value = 35;
-            simR.value = 15;
-            simA.value = 15;
-            updateSimLabels();
+            applyCategoryDefaults(simCatSelect ? parseInt(simCatSelect.value) : 4);
             runRankSimulation();
         });
     }
@@ -565,13 +582,24 @@
             'Active Noise Cancelling': parseFloat(simA.value)
         };
 
+        // The engine requires weights to sum to exactly 100%. Don't fire the request
+        // otherwise — show a hint so the sliders can be rebalanced first.
+        const wTotal = weights['Battery Life (hours)'] + weights['Price (INR)'] + weights['Rating'] + weights['Active Noise Cancelling'];
+        if (Math.round(wTotal) !== 100) {
+            if (simStatus) simStatus.textContent = `Adjust weights to total 100% (now ${Math.round(wTotal)}%)`;
+            return;
+        }
+
         const tbody = document.getElementById('simResultsBody');
         if (simStatus) simStatus.textContent = 'Querying ranking engine...';
 
         try {
             const resp = await fetch('{{ url_for("storefront.smart_rank") }}', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: { 
+                    'Content-Type': 'application/json',
+                    'X-CSRFToken': '{{ csrf_token() }}'
+                },
                 body: JSON.stringify({
                     category_id: catId,
                     custom_weights: weights,

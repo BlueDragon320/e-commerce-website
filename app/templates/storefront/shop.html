@@ -109,9 +109,13 @@
 
                     <div class="p-4 flex-1 flex flex-col">
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5 group-hover:text-rose-600 transition">
-                            <a href="{{ url_for('storefront.product_detail', product_id=item.local_product_id or item.product_id) }}">
+                            {% if item.local_product_id %}
+                            <a href="{{ url_for('storefront.product_detail', product_id=item.local_product_id) }}">
                                 {{ item.name }}
                             </a>
+                            {% else %}
+                            {{ item.name }}
+                            {% endif %}
                         </h3>
 
                         <!-- Customer Rating -->
@@ -155,12 +159,18 @@
                                     {{ currency }}{{ '{:,.0f}'.format(item.price or item.attributes.get('Price (INR)', {}).get('display_value', 2999)) }}
                                 </span>
                             </div>
-                            <form action="{{ url_for('storefront.add_to_cart', product_id=item.local_product_id or item.product_id) }}" method="POST">
+                            {% if item.local_product_id %}
+                            <form action="{{ url_for('storefront.add_to_cart', product_id=item.local_product_id) }}" method="POST">
                                 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
                                 <button type="submit" class="px-3 py-1.5 bg-slate-900 hover:bg-rose-600 text-white text-xs font-bold rounded-lg transition flex items-center gap-1">
                                     <i class="fa-solid fa-plus text-[10px]"></i> Cart
                                 </button>
                             </form>
+                            {% else %}
+                            <button type="button" disabled class="px-3 py-1.5 bg-slate-200 text-slate-400 text-xs font-bold rounded-lg cursor-not-allowed flex items-center gap-1">
+                                <i class="fa-solid fa-ban text-[10px]"></i> N/A
+                            </button>
+                            {% endif %}
                         </div>
                     </div>
                 </div>
