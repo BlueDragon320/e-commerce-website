@@ -1,56 +1,49 @@
 ================================================================================
-   SEARCH & DYNAMIC WEIGHTS INPUT TESTING EXECUTION LOG (23 TESTS)
-   Execution Timestamp: 2026-11-15 05:37:26 UTC
+   SEARCH & DYNAMIC WEIGHTS INPUT TESTING EXECUTION LOG
+   Execution Timestamp: 2026-11-28 05:05:44 UTC
 ================================================================================
 
->>> [SUITE 1: Ranking Engine Search & Dynamic Weights (14 Tests)]
-/home/blue/.local/lib/python3.14/site-packages/pytest_asyncio/plugin.py:299: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
-The event loop scope for asynchronous fixtures will default to the "fixture" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session"
-
-  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+>>> [SUITE 1: Ranking Engine Search & Dynamic Weights]
 ============================= test session starts ==============================
-platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python
+platform linux -- Python 3.14.10, pytest-9.1.1, pluggy-1.6.0 -- /home/blue/venv/bin/python
 cachedir: .pytest_cache
-rootdir: /home/blue/MiniProject/weighted-ranking-engine
-plugins: anyio-4.15.1, playwright-0.10.0, asyncio-1.4.0, platformdirs-4.14.5
-asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-collecting ... collected 37 items / 21 deselected / 16 selected
+rootdir: /home/blue/mini-pjct/Product-Catalogue-Ranked-Search
+plugins: flask-1.3.0
+collecting ... collected 41 items / 22 deselected / 19 selected
 
-tests/test_api.py::test_api_search_and_ranking PASSED                    [  6%]
-tests/test_api.py::test_api_custom_weights_personalization PASSED        [ 12%]
-tests/test_api.py::test_api_whitespace_and_typo_search PASSED            [ 18%]
-tests/test_api.py::test_api_attribute_range_filter_min PASSED            [ 25%]
-tests/test_api.py::test_api_attribute_range_filter_between PASSED        [ 31%]
-tests/test_api.py::test_api_attribute_range_filter_excludes_unmatched_attribute PASSED [ 37%]
-tests/test_api.py::test_api_attribute_range_filter_with_sponsored_exclusion PASSED [ 43%]
-tests/test_api.py::test_api_attribute_range_filter_invalid_numeric PASSED [ 50%]
-tests/test_api.py::test_api_search_display_attributes_and_badges PASSED  [ 56%]
-tests/test_api.py::test_api_search_fallback_display_badges PASSED        [ 62%]
-tests/test_api.py::test_api_custom_weights_nan_and_bounds_validation PASSED [ 68%]
-tests/test_api.py::test_api_search_log_records_company_id PASSED         [ 75%]
-tests/test_models.py::test_attribute_weight_sum_valid PASSED             [ 81%]
-tests/test_models.py::test_attribute_weight_sum_invalid PASSED           [ 87%]
-tests/test_models.py::test_deactivated_attribute_excluded_from_weight PASSED [ 93%]
+tests/test_api.py::test_api_search_and_ranking PASSED                    [  5%]
+tests/test_api.py::test_api_custom_weights_personalization PASSED        [ 10%]
+tests/test_api.py::test_api_whitespace_and_typo_search PASSED            [ 15%]
+tests/test_api.py::test_api_attribute_range_filter_min PASSED            [ 21%]
+tests/test_api.py::test_api_attribute_range_filter_between PASSED        [ 26%]
+tests/test_api.py::test_api_attribute_range_filter_excludes_unmatched_attribute PASSED [ 31%]
+tests/test_api.py::test_api_attribute_range_filter_with_sponsored_exclusion PASSED [ 36%]
+tests/test_api.py::test_api_attribute_range_filter_invalid_numeric PASSED [ 42%]
+tests/test_api.py::test_api_search_display_attributes_and_badges PASSED  [ 47%]
+tests/test_api.py::test_api_search_fallback_display_badges PASSED        [ 52%]
+tests/test_api.py::test_api_custom_weights_nan_and_bounds_validation PASSED [ 57%]
+tests/test_api.py::test_api_search_log_records_company_id PASSED         [ 63%]
+tests/test_api.py::test_rating_sync_and_api_search_rating PASSED         [ 68%]
+tests/test_api.py::test_api_custom_weights_return_personalised_scores PASSED [ 73%]
+tests/test_api.py::test_api_custom_weights_via_get_querystring PASSED    [ 78%]
+tests/test_models.py::test_attribute_weight_sum_valid PASSED             [ 84%]
+tests/test_models.py::test_attribute_weight_sum_invalid PASSED           [ 89%]
+tests/test_models.py::test_deactivated_attribute_excluded_from_weight PASSED [ 94%]
 tests/test_edge_cases.py::test_zero_weight_attributes PASSED             [100%]
 
-====================== 16 passed, 21 deselected in 0.89s =======================
+====================== 19 passed, 22 deselected in 1.02s =======================
 
->>> [SUITE 2: E-Commerce Storefront Search, Sliders & Typo Tolerance (9 Tests)]
-/home/blue/.local/lib/python3.14/site-packages/pytest_asyncio/plugin.py:299: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
-The event loop scope for asynchronous fixtures will default to the "fixture" caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session"
-
-  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+>>> [SUITE 2: E-Commerce Storefront Search, Sliders & Typo Tolerance]
 ============================= test session starts ==============================
-platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python
+platform linux -- Python 3.14.10, pytest-9.1.1, pluggy-1.6.0 -- /home/blue/venv/bin/python
 cachedir: .pytest_cache
-rootdir: /home/blue/MiniProject/ECommerce-Site
-plugins: anyio-4.15.1, playwright-0.10.0, asyncio-1.4.0, platformdirs-4.14.5
-asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-collecting ... collected 34 items / 25 deselected / 9 selected
+rootdir: /home/blue/mini-pjct/e-commerce-website
+plugins: flask-1.3.0
+collecting ... collected 36 items / 27 deselected / 9 selected
 
 tests/test_engine_client.py::test_search_offline_fallback PASSED         [ 11%]
 tests/test_engine_client.py::test_search_with_custom_weights PASSED      [ 22%]
-tests/test_engine_client.py::test_live_engine_search_noise_products SKIPPED [ 33%]
+tests/test_engine_client.py::test_live_engine_search_noise_products PASSED [ 33%]
 tests/test_storefront.py::test_smart_rank_api PASSED                     [ 44%]
 tests/test_storefront.py::test_search_synonyms_ear_phones PASSED         [ 55%]
 tests/test_storefront.py::test_search_synonyms_ear_pods PASSED           [ 66%]
@@ -58,4 +51,4 @@ tests/test_storefront.py::test_search_headphones_whitespace_and_typos PASSED [ 7
 tests/test_storefront.py::test_search_typo_tolerance_and_whitespace PASSED [ 88%]
 tests/test_storefront.py::test_storefront_hides_dynamic_weights PASSED   [100%]
 
-================= 8 passed, 1 skipped, 25 deselected in 0.41s ==================
+======================= 9 passed, 27 deselected in 0.67s =======================
