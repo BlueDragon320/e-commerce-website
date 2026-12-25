@@ -1,6 +1,6 @@
 -- =============================================================================
 -- ENGINE 1: DATA & INTEGRITY (RDBMS SCHEMA, DDL, DML, EVOLUTION & AUDIT QUERIES)
--- Project: Product Catalogue Ranked Search & Noise E-Commerce Catalog Platform
+-- Project: Product Catalogue Ranked Search
 -- Standard: ANSI SQL / PostgreSQL / MySQL / SQLite RDBMS Compliant
 -- Author / Engine Lead: Engine 1 (Data & Integrity)
 -- Description: Contains daily progression of DDL, ALTER, DML (INSERT, UPDATE, DELETE),

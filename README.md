@@ -70,7 +70,7 @@ The platform operates as a distributed system: the **Product Catalogue Ranked Se
 Open Terminal 1:
 
 ```bash
-cd /home/blue/MiniProject/weighted-ranking-engine
+cd /home/blue/MiniProject/Product-Catalogue-Ranked-Search
 
 # Activate virtual environment
 source venv/bin/activate  # or python3 -m venv venv && source venv/bin/activate

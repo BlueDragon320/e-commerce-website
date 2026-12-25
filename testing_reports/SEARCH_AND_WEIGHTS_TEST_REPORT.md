@@ -57,7 +57,7 @@ This report documents the verification of the two most critical algorithmic subs
 
 ```bash
 # Run all Search & Dynamic Weights tests on the Ranking Engine
-cd /home/blue/MiniProject/weighted-ranking-engine
+cd /home/blue/MiniProject/Product-Catalogue-Ranked-Search
 python -m pytest tests/test_api.py tests/test_models.py tests/test_edge_cases.py -k "weight or search or filter or typo" -v
 
 # Run all Search & Dynamic Weights tests on the Storefront Client
