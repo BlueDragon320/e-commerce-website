@@ -1,6 +1,6 @@
 -- =============================================================================
 -- ENGINE 1: DATA & INTEGRITY (RDBMS SCHEMA, DDL, DML, EVOLUTION & AUDIT QUERIES)
--- Project: Weighted Ranking Engine & Noise E-Commerce Catalog Platform
+-- Project: Product Catalogue Ranked Search & Noise E-Commerce Catalog Platform
 -- Standard: ANSI SQL / PostgreSQL / MySQL / SQLite RDBMS Compliant
 -- Author / Engine Lead: Engine 1 (Data & Integrity)
 -- Description: Contains daily progression of DDL, ALTER, DML (INSERT, UPDATE, DELETE),
@@ -8,7 +8,7 @@
 -- =============================================================================
 
 -- =============================================================================
--- PART 1: SERVICE A — WEIGHTED RANKING ENGINE DATABASE SCHEMA (Port 5000)
+-- PART 1: SERVICE A — Product Catalogue Ranked Search DATABASE SCHEMA (Port 5000)
 -- Database Name: ranking_engine
 -- =============================================================================
 

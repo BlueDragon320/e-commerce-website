@@ -1,6 +1,6 @@
 # Enterprise Integration Guide — Product Catalogue Ranked Search
 
-> **The Definitive Blueprint for Integrating Any E-Commerce Platform with the Weighted Ranking Engine.**  
+> **The Definitive Blueprint for Integrating Any E-Commerce Platform with the Product Catalogue Ranked Search.**  
 > Transform basic product listings into deterministic, multi-criteria AI recommendations with transparent customer personalization, sponsored placement controls, and embedded administrative governance.
 
 ---
@@ -52,8 +52,8 @@ This 1-dimensional sorting introduces critical business flaws:
 3. **No Personalization**: Every customer sees the identical order regardless of whether they need long battery life or budget pricing.
 4. **Sponsor Distrust**: Hardcoded banner ads feel intrusive, while undisclosed sponsored results erode customer trust.
 
-### The Weighted Ranking Engine Solution
-The **Weighted Ranking Engine** evaluates all key product attributes simultaneously using mathematical normalization and configurable category weights:
+### The Product Catalogue Ranked Search Solution
+The **Product Catalogue Ranked Search** evaluates all key product attributes simultaneously using mathematical normalization and configurable category weights:
 
 $$\text{Composite Score} = \sum_{i=1}^{n} \Big( \text{Normalized}(A_i) \times \frac{W_i}{100} \Big)$$
 
@@ -78,7 +78,7 @@ graph TD
         AdminHub["Store Admin Hub<br/>(/admin/ranking-engine)"]
     end
 
-    subgraph Service_Layer ["Weighted Ranking Engine Microservice (:5000)"]
+    subgraph Service_Layer ["Product Catalogue Ranked Search Microservice (:5000)"]
         APIRouter["B2B REST API Router<br/>(/api/v1/search, /categories)"]
         TenantGuard["Tenant Isolation Guard<br/>(X-Company-ID: 1)"]
         NormEngine["Min-Max Normalization Engine"]
@@ -353,7 +353,7 @@ To eliminate consumer skepticism, every product card and detail page should prov
 Store administrators must have seamless control over weights, active categories, and campaign sponsorships without logging into separate infrastructure.
 
 ### Embedded Sandboxed Iframe Hub
-Embed the Weighted Ranking Engine directly within your store's admin console (`/admin/ranking-engine`):
+Embed the Product Catalogue Ranked Search directly within your store's admin console (`/admin/ranking-engine`):
 
 ```html
 <div class="engine-iframe-wrapper">
@@ -366,7 +366,7 @@ Embed the Weighted Ranking Engine directly within your store's admin console (`/
     id="engineIframe"
     src="http://localhost:5000/admin"
     class="engine-iframe"
-    title="Weighted Ranking Engine Console"
+    title="Product Catalogue Ranked Search Console"
     sandbox="allow-same-origin allow-scripts allow-forms allow-popups"
     allow="fullscreen">
   </iframe>
@@ -399,7 +399,7 @@ document.getElementById('runSimulatorBtn').addEventListener('click', async () =>
 
 ## 9. Step 7: Search Telemetry & Analytics
 
-The Weighted Ranking Engine automatically records incoming queries, result counts, and timestamps in the `SearchLog` table:
+The Product Catalogue Ranked Search automatically records incoming queries, result counts, and timestamps in the `SearchLog` table:
 - **Search Frequency Counters**: Product `search_count` increments automatically every time an item appears in returned results.
 - **Query Intelligence**: Store admins can visit `/insights/` to inspect top search terms, zero-result search terms, and domain engagement distributions.
 - **Sponsor Compliance Gauge**: Displays real-time ratio metrics ensuring sponsored placements never exceed the 20% (1 in 5) platform boundary.

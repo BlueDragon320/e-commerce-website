@@ -1,13 +1,13 @@
 # B2B Engine REST API Reference — Client Developer Specification
 
-> Complete technical reference for e-commerce developers consuming the **Weighted Ranking Engine REST API (v1)**.  
+> Complete technical reference for e-commerce developers consuming the **Product Catalogue Ranked Search REST API (v1)**.  
 > This specification covers authentication/tenant identification, endpoints, request parameters, JSON schemas, dynamic weight tuning, and error responses.
 
 ---
 
 ## 🔐 Tenant Identification & Authentication
 
-The Weighted Ranking Engine is a multi-tenant B2B service. Every API request must identify the tenant company. The engine accepts tenant identification through three mechanisms (in order of precedence):
+The Product Catalogue Ranked Search is a multi-tenant B2B service. Every API request must identify the tenant company. The engine accepts tenant identification through three mechanisms (in order of precedence):
 
 1. **HTTP Request Header**:
    ```http
@@ -77,7 +77,7 @@ Used when submitting complex queries with **Dynamic Custom Weights** for custome
 ```json
 {
   "status": "success",
-  "engine": "Weighted Ranking Engine",
+  "engine": "Product Catalogue Ranked Search",
   "company_id": 1,
   "company_name": "TechMart Electronics",
   "query": "anc earbuds",

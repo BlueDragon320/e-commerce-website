@@ -3,7 +3,7 @@
 > **Course**: BCA Mini-Project • Theme 2: Search & Ranking System  
 > **Collaborators**: Vaibhav (Dev-1 • `01fe24bca300`) & Shrinivas (Dev-2 • `01fe24bca311`)  
 > **Repositories**:  
-> 1. `Product-Catalogue-Ranked-Search` (Weighted Ranking Engine Microservice • Port 5000)  
+> 1. `Product-Catalogue-Ranked-Search` (Product Catalogue Ranked Search Microservice • Port 5000)  
 > 2. `e-commerce-website` (Noise Consumer E-Commerce Storefront • Port 8000)  
 
 ---
@@ -372,7 +372,7 @@ git push origin main --tags
 Both microservices should run concurrently on separate terminal tabs:
 
 ```bash
-# Terminal 1: Weighted Ranking Engine (Port 5000)
+# Terminal 1: Product Catalogue Ranked Search (Port 5000)
 cd /home/blue/Collage-Mini-Project/Product-Catalogue-Ranked-Search
 source venv/bin/activate
 python run.py

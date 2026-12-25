@@ -61,7 +61,7 @@ The application uses sensible defaults out of the box, but can be customized via
 | :--- | :--- | :--- |
 | `FLASK_ENV` | `development` | Runtime mode: `development`, `testing`, or `production`. |
 | `PORT` | `8000` | Port where the storefront web server listens. |
-| `RANKING_ENGINE_URL` | `http://localhost:5000` | Target URL of the Weighted Ranking Engine microservice. |
+| `RANKING_ENGINE_URL` | `http://localhost:5000` | Target URL of the Product Catalogue Ranked Search microservice. |
 | `RANKING_COMPANY_ID` | `1` | Multi-tenant tenant identifier assigned to Noise. |
 | `SECRET_KEY` | `noise-ecommerce-secret-key-2026` | Secret key used to sign session cookies and CSRF tokens. |
 | `DEV_DATABASE_URL` | `sqlite:///instance/noise_ecommerce.db` | Custom database connection URI (optional). |
@@ -82,7 +82,7 @@ export SECRET_KEY="your-production-secret-here"
 
 To experience the full distributed microservice architecture, start both services concurrently in separate terminal sessions:
 
-#### Terminal 1 — Start the Weighted Ranking Engine (Port 5000):
+#### Terminal 1 — Start the Product Catalogue Ranked Search (Port 5000):
 ```bash
 cd /home/blue/Collage-Mini-Project/Product-Catalogue-Ranked-Search
 source venv/bin/activate 2>/dev/null || true

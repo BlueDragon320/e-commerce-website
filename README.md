@@ -1,18 +1,18 @@
 # Product Catalogue Ranked Search
 
 > **Listen to the Noise Within.**  
-> A high-performance lifestyle electronics e-commerce storefront powered by the **Weighted Ranking Engine (B2B Microservice)**. Delivers deterministic multi-criteria product ranking, dynamic customer personalization sliders, transparent score attribution, and an embedded engine management console.
+> A high-performance lifestyle electronics e-commerce storefront powered by the **Product Catalogue Ranked Search (B2B Microservice)**. Delivers deterministic multi-criteria product ranking, dynamic customer personalization sliders, transparent score attribution, and an embedded engine management console.
 
 ---
 
 ## 🌟 Key Highlights & Capabilities
 
-- **Multi-Tenant Weighted Ranking Integration**: Consumes the B2B REST API of the Weighted Ranking Engine running on port `5000` under Tenant Company `#1` (TechMart / Noise).
+- **Multi-Tenant Weighted Ranking Integration**: Consumes the B2B REST API of the Product Catalogue Ranked Search running on port `5000` under Tenant Company `#1` (TechMart / Noise).
 - **Personalized Recommendation Sliders**: Shoppers can open the **Smart Tuner** drawer to adjust attribute weights (Battery Life, Price, Rating, ANC) in real time. Products re-rank dynamically via AJAX.
 - **Sponsored Placement Interleaving**: Renders organic search results interleaved with active sponsored products adhering to strict anti-bias policies (1:5 sponsored-to-organic ratio).
 - **Transparent Mathematical Attribution**: "Why is this ranked #X?" modal and breakdown widget showing Min-Max normalized values, category weights, and raw metric contributions.
 - **Embedded Engine Admin Console**: Store administrators can manage category attributes, weights, and sponsored campaigns without leaving their store dashboard via an embedded, sandboxed console and native REST query simulator.
-- **Resilient Offline Fallback Architecture**: If the Weighted Ranking Engine microservice is unreachable, the storefront gracefully switches to local database ranking, ensuring zero user-facing downtime.
+- **Resilient Offline Fallback Architecture**: If the Product Catalogue Ranked Search microservice is unreachable, the storefront gracefully switches to local database ranking, ensuring zero user-facing downtime.
 - **Complete Shopping Experience**: Seamless shopping bag, session-persisted cart, checkout with GST calculation, and order tracking.
 
 ---
@@ -38,7 +38,7 @@
                │ REST API (:5000/api/v1/...)   │ JSON Payload
                ▼                               │
 ┌─────────────────────────────────────────────────────────────┐
-│          Weighted Ranking Engine (Flask Microservice :5000) │
+│          Product Catalogue Ranked Search (Flask Microservice :5000) │
 │                                                             │
 │   ├── Normalization Engine (Min-Max continuous & binary)    │
 │   ├── Composite Scorer & Multi-Tenant Isolation (Tenant #1) │
@@ -57,7 +57,7 @@
 
 ## ⚡ Dual-Server Setup & Quick Start
 
-The platform operates as a distributed system: the **Weighted Ranking Engine** runs as a B2B backend service on port `5000`, while the **Noise E-Commerce Site** runs on port `8000`.
+The platform operates as a distributed system: the **Product Catalogue Ranked Search** runs as a B2B backend service on port `5000`, while the **Noise E-Commerce Site** runs on port `8000`.
 
 ### Prerequisites
 - Python 3.10 or higher
@@ -65,7 +65,7 @@ The platform operates as a distributed system: the **Weighted Ranking Engine** r
 
 ---
 
-### Step 1: Start the Weighted Ranking Engine (Port 5000)
+### Step 1: Start the Product Catalogue Ranked Search (Port 5000)
 
 Open Terminal 1:
 
@@ -84,7 +84,7 @@ python seed.py
 # Start ranking engine server
 python run.py
 ```
-> The Weighted Ranking Engine is now running at `http://localhost:5000`.
+> The Product Catalogue Ranked Search is now running at `http://localhost:5000`.
 
 ---
 
@@ -117,7 +117,7 @@ python run.py
 ### 1. Storefront Catalog & Dynamic Multi-Criteria Search
 - Navigate to `http://localhost:8000/shop`.
 - Free-text search matches across product titles and categories.
-- Results are ranked by the Weighted Ranking Engine using multi-attribute scoring (`Battery Life`, `Price`, `Rating`, `ANC`).
+- Results are ranked by the Product Catalogue Ranked Search using multi-attribute scoring (`Battery Life`, `Price`, `Rating`, `ANC`).
 - Product cards highlight rank badges (`#01`, `#02`, `#03`), composite score percentage (e.g. `88.5% SCORE`), and specification pills.
 
 ### 2. Interactive Recommendation Tuner Drawer
