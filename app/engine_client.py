@@ -348,7 +348,7 @@ def build_display_badges_for_item(item):
 class RankingEngineClient:
     """
     Robust B2B client that connects the Noise E-Commerce site to the
-    Weighted Ranking Engine microservice at http://localhost:5000.
+    Product Catalogue Ranked Search microservice at http://localhost:5000.
     Includes automatic graceful fallback to local database search if engine is offline.
     """
 
@@ -883,7 +883,7 @@ class RankingEngineClient:
                                 category=item.get('category_name') or 'Electronics',
                                 price=engine_price if engine_price is not None else 2999.0,
                                 image_url=engine_img,
-                                description='High performance electronics integrated with Weighted Ranking Engine analytics.',
+                                description='High performance electronics integrated with Product Catalogue Ranked Search analytics.',
                                 rating=rating_val,
                                 review_count=review_val,
                                 in_stock=True
@@ -977,7 +977,7 @@ class RankingEngineClient:
 
     def sync_product_to_engine(self, product):
         """
-        Sync product price, rating, and name to the Weighted Ranking Engine.
+        Sync product price, rating, and name to the Product Catalogue Ranked Search.
         Sends POST/PUT to f"{self.base_url}/api/v1/product/{product_id}?company_id={self.company_id}"
         with both 'price' and 'rating' as core default attributes.
         Handles network exceptions gracefully with logger.warning.

@@ -381,7 +381,7 @@ def delete_product(product_id):
 def ranking_engine():
     """
     Dedicated Search Engine Admin Panel:
-    a) Embedded iframe view of the Weighted Ranking Engine console (http://localhost:5000/admin, /admin/category/1/overview, /insights).
+    a) Embedded iframe view of the Product Catalogue Ranked Search console (http://localhost:5000/admin, /admin/category/1/overview, /insights).
     b) Native status check & schema inspection (connection status, active attributes, weights, weight simulator).
     c) Ranked products per category computed by the engine.
     """

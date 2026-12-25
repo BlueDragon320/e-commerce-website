@@ -268,7 +268,7 @@ def product_detail(product_id):
                 rating=engine_rating if (engine_rating is not None and engine_rating > 0) else 4.2,
                 review_count=145,
                 image_url=image_url_val,
-                description='High performance electronics integrated with Weighted Ranking Engine analytics.',
+                description='High performance electronics integrated with Product Catalogue Ranked Search analytics.',
                 in_stock=True
             )
             try:

@@ -1,6 +1,6 @@
 {% extends 'admin/base.html' %}
 
-{% block title %}Search Engine Admin — Weighted Ranking Engine B2B Console{% endblock %}
+{% block title %}Search Engine Admin — Product Catalogue Ranked Search B2B Console{% endblock %}
 {% block header_title %}Search Engine Admin Panel & Calibration{% endblock %}
 
 {% block content %}
@@ -13,7 +13,7 @@
                     <span class="w-3 h-3 rounded-full {% if health.status == 'online' %}bg-emerald-500 animate-pulse{% else %}bg-amber-500{% endif %}"></span>
                     <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">B2B Integration Gateway</span>
                 </div>
-                <h3 class="text-2xl font-black text-slate-900 tracking-tight">Weighted Ranking Engine</h3>
+                <h3 class="text-2xl font-black text-slate-900 tracking-tight">Product Catalogue Ranked Search</h3>
                 <p class="text-xs text-slate-500 mt-1">
                     Microservice endpoint: <code class="px-2 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-[11px]">{{ engine_url }}</code>
                 </p>
@@ -423,15 +423,15 @@
         </div>
     </div>
 
-    <!-- Section 4: Embedded Iframe View of Weighted Ranking Engine Console -->
+    <!-- Section 4: Embedded Iframe View of Product Catalogue Ranked Search Console -->
     <div class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm">
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4">
             <div>
                 <h3 class="font-black text-slate-900 text-lg flex items-center gap-2">
-                    <i class="fa-solid fa-window-maximize text-rose-600"></i> Embedded Weighted Ranking Engine Console (:5000)
+                    <i class="fa-solid fa-window-maximize text-rose-600"></i> Embedded Product Catalogue Ranked Search Console (:5000)
                 </h3>
                 <p class="text-xs text-slate-500 mt-0.5">
-                    Direct live view into the Weighted Ranking Engine administration and analytics portal on port 5000.
+                    Direct live view into the Product Catalogue Ranked Search administration and analytics portal on port 5000.
                 </p>
             </div>
 
@@ -462,7 +462,7 @@
         <div class="w-full h-[650px] rounded-2xl border border-slate-300 overflow-hidden shadow-inner bg-slate-50">
             <iframe id="engineIframe" src="{{ engine_url }}/auth/sso?next=/admin/category/{{ categories_data.get('categories', [{}])[0].get('category_id', 4) }}/overview" 
                     class="w-full h-full border-0" 
-                    title="Weighted Ranking Engine Console"></iframe>
+                    title="Product Catalogue Ranked Search Console"></iframe>
         </div>
     </div>
 </div>

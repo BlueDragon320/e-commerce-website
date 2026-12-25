@@ -129,7 +129,7 @@ def test_admin_ranking_engine_page(admin_client):
     """
     resp = admin_client.get('/admin/ranking-engine')
     assert resp.status_code == 200
-    assert b'Weighted Ranking Engine' in resp.data
+    assert b'Product Catalogue Ranked Search' in resp.data
     assert b'Engine Schema & Attribute Weight Configuration' in resp.data
     assert b'Section A: Attribute Schema' in resp.data
     assert b'Section B: Ranked Products in this Category' in resp.data

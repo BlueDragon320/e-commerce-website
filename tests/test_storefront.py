@@ -4,7 +4,7 @@ def test_homepage(client):
     """Test homepage loads with hero banners and top ranked grid."""
     resp = client.get('/')
     assert resp.status_code == 200
-    assert b'noise' in resp.data
+    assert b'<title>Product Catalogue Ranked Search</title>' in resp.data
     assert b'Top Ranked by Engine' in resp.data
 
 def test_shop_page(client):
