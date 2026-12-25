@@ -1,7 +1,7 @@
 # The 4-Engine System Architecture & Viva Preparation Manual
 
 > **Course**: BCA Mini-Project • Academic Theme 2: Search & Ranking Platform  
-> **Project Title**: Multi-Tenant Weighted Ranking Microservice & Noise E-Commerce Storefront  
+> **Project Title**: Product Catalogue Ranked Search  
 > **Team Members**:  
 > * **Vaibhav Patil** (Roll: `01fe24bca300`) — Primary Engine Lead: **Engine 1 (Data & Integrity)** & **Engine 3 (Logic & Rule / Backend)**  
 > * **Shrinivas** (Roll: `01fe24bca311`) — Primary Engine Lead: **Engine 2 (Interface & Access / UI)** & **Engine 4 (Testing & Validation)**  

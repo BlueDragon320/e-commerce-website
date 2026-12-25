@@ -1,6 +1,6 @@
 # 🔍 Search & Dynamic Weights Input Testing Report
 
-**Project:** Noise E-Commerce Storefront & Weighted Multi-Tenant B2B Ranking Engine  
+**Project:** Product Catalogue Ranked Search  
 **Focus Area:** Parametric Search, Query Normalization, Fuzzy Typos, Attribute Range Filters, and Dynamic Custom Weights Input Testing  
 **Test Framework:** Pytest 9.2.0 | Python 3.14.10 | Linux  
 **Status:** ✅ **23 / 23 Search & Weights Test Cases Passed (100% Success Rate)**  

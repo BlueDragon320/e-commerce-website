@@ -1,6 +1,6 @@
-# Setup & Deployment Guide — Noise E-Commerce Storefront
+# Setup & Deployment Guide — Product Catalogue Ranked Search
 
-This guide provides step-by-step instructions for installing, configuring, and operating the **Noise E-Commerce Platform** (Storefront Microservice Consumer).
+This guide provides step-by-step instructions for installing, configuring, and operating the **Product Catalogue Ranked Search** (Storefront Microservice Consumer).
 
 ---
 

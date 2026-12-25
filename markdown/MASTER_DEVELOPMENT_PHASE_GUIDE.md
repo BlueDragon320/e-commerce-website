@@ -353,7 +353,7 @@ cd /home/blue/Collage-Mini-Project/Product-Catalogue-Ranked-Search
 git pull origin main
 git add tests/test_edge_cases.py docs/api_reference.md function_map.md .gitignore LICENSE
 git commit -m "Add edge-case test suite, API reference documentation, and release licensing"
-git tag -a v1.0 -m "Release v1.0: Product Catalogue Ranked Search Microservice"
+git tag -a v1.0 -m "Release v1.0: Product Catalogue Ranked Search"
 git push origin main --tags
 
 # Repo 2: e-commerce-website

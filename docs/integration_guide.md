@@ -1,4 +1,4 @@
-# Enterprise Integration Guide — Weighted Ranking Engine (B2B SaaS)
+# Enterprise Integration Guide — Product Catalogue Ranked Search
 
 > **The Definitive Blueprint for Integrating Any E-Commerce Platform with the Weighted Ranking Engine.**  
 > Transform basic product listings into deterministic, multi-criteria AI recommendations with transparent customer personalization, sponsored placement controls, and embedded administrative governance.

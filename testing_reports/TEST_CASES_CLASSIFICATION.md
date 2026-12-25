@@ -1,6 +1,6 @@
 # 🧪 Test Cases Classification — Positive, Negative & Edge Cases
 
-This document outlines the test case coverage for the **Noise Dual-Engine Platform** (`Product-Catalogue-Ranked-Search` and `e-commerce-website`), matching the college deliverable **[`TEST_CASES_ENGINE4.xlsx`](file:///home/blue/Collage-Mini-Project/college_engine_deliverables/TEST_CASES_ENGINE4.xlsx)** and our **118 automated Pytest test cases**.
+This document outlines the test case coverage for the **Product Catalogue Ranked Search** (`Product-Catalogue-Ranked-Search` and `e-commerce-website`), matching the college deliverable **[`TEST_CASES_ENGINE4.xlsx`](file:///home/blue/Collage-Mini-Project/college_engine_deliverables/TEST_CASES_ENGINE4.xlsx)** and our **118 automated Pytest test cases**.
 
 ---
 

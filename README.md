@@ -1,4 +1,4 @@
-# Noise E-Commerce Platform — Smart Tech Storefront
+# Product Catalogue Ranked Search
 
 > **Listen to the Noise Within.**  
 > A high-performance lifestyle electronics e-commerce storefront powered by the **Weighted Ranking Engine (B2B Microservice)**. Delivers deterministic multi-criteria product ranking, dynamic customer personalization sliders, transparent score attribution, and an embedded engine management console.
